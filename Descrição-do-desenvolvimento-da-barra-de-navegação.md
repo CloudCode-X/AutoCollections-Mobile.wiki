@@ -9,7 +9,11 @@ A seguir temos a barra de navegação superior (`AppBar`) dividida em blocos de 
 ```
 import 'package:flutter/material.dart';
 
-class AppNavigationBar extends StatelessWidget implements PreferredSizeWidget {
+class AppNavigationBar extends 
+
+StatelessWidget implements 
+
+PreferredSizeWidget {
 ```
 
 função: Este bloco importa o pacote Flutter Material, essencial para criar widgets visuais. A classe `AppNavigationBar` é declarada como `StatelessWidget` e implementa `PreferredSizeWidget`, permitindo definir uma altura fixa para a barra e utilizá-la como app bar em diferentes telas.
