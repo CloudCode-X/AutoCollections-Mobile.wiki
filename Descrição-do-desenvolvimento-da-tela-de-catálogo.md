@@ -236,3 +236,21 @@ class _HoverableCardState extends State<_HoverableCard> {
 função: Este bloco trata a interação e a exibição visual do card. O `MouseRegion` detecta quando o cursor passa sobre o card, alterando o estado para criar um efeito de destaque. O `GestureDetector` torna o card clicável, redirecionando o usuário para a página de descrição do produto. O `AnimatedContainer` permite animações suaves ao mudar a cor e o tamanho da sombra durante o `hover`. Dentro dele, uma `Column` organiza a imagem do produto, o nome e o preço. A imagem fica dentro de um container branco centralizado, garantindo contraste. Assim, este bloco constrói um card responsivo, animado e totalmente funcional, que apresenta os produtos e permite acessar detalhes ao clicar.
 
 ---
+
+# Resumo Geral da Tela
+
+A tela de catálogo:
+
+- Possui app bar personalizada.
+
+- Exibe o título “Catálogo” centralizado.
+
+- Mostra os produtos em uma grade de duas colunas.
+
+- Cada card apresenta imagem, nome e preço do produto.
+
+- Cards têm efeito de hover e são clicáveis para abrir a página de descrição.
+
+- O layout é responsivo, ajustando o tamanho dos cards à largura da tela.
+
+- Foi construída para facilitar a navegação e a visualização dos produtos.
