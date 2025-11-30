@@ -1,4 +1,4 @@
-# Desenvolvimento da tela de descrição detalhada do produto
+# Desenvolvimento da tela de descrição do produto
 
 Esta tela exibe informações completas de um produto, incluindo imagem, preço, descrição, avaliação em estrelas e comentários gerados automaticamente, a seguir temos sua explicação dividida em blocos.
 
