@@ -217,7 +217,7 @@ função: Este bloco cria a grade de marcas usando `GridView.builder`. Cada marc
 
 A tela de marcas:
 
-- Possui app bar personalizada.
+- Possui barra de navegação. 
 -  Exibe o título “Marcas” centralizado e a logo do cliente.
 -  Mostra as marcas em uma grade de duas colunas.
 -  Cada card apresenta o logo, nome da marca e botão “Saber mais”.
