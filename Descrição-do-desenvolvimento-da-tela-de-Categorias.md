@@ -177,10 +177,10 @@ função: Este bloco monta o layout principal da tela. Um `ListView.builder` cri
 
 A tela de Categorias:
 
-* Possui app bar personalizada.
-* Exibe o título “Categorias” centralizado no topo.
-* Carrega categorias e produtos dos dados JSON através de serviços.
-* Cada categoria é exibida em um card clicável.
-* Ao clicar, o usuário vai para a tela de descrição com produtos filtrados.
-* Layout responsivo, adaptando os cards a diferentes larguras de tela.
-* Foi construída para facilitar a navegação por categorias e a visualização dos produtos correspondentes.
+-  Possui app bar personalizada.
+-  Exibe o título “Categorias” centralizado no topo.
+-  Carrega categorias e produtos dos dados JSON através de serviços.
+-  Cada categoria é exibida em um card clicável.
+-  Ao clicar, o usuário vai para a tela de descrição com produtos filtrados.
+-  Layout responsivo, adaptando os cards a diferentes larguras de tela.
+ - Foi construída para facilitar a navegação por categorias e a visualização dos produtos correspondentes.
