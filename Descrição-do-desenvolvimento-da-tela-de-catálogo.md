@@ -252,3 +252,5 @@ A tela de catálogo:
 - O layout é responsivo, ajustando o tamanho dos cards à largura da tela.
 
 - Foi construída para facilitar a navegação e a visualização dos produtos.
+
+- Os dados dos produtos exibidos vêm de através de um arquivo JSON, integrando a interface com a fonte de dados.
