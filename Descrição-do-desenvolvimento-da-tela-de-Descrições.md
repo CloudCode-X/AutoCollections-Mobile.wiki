@@ -4,7 +4,7 @@ A seguir, temos a explicação de todo o código da tela que exibe a descrição
 
 ---
 
-# Bloco 1 – Estrutura dos cards de produtos (`ProdutoCardDescricao`)
+# Bloco 1 – Estrutura dos cards de produtos
 
 ```dart
 class ProdutoCardDescricao extends StatefulWidget {
@@ -110,7 +110,7 @@ função: Este bloco monta visualmente o card de cada produto, aplicando efeitos
 
 ---
 
-# Bloco 3 – Tela de descrição (`DescricaoScreen`)
+# Bloco 3 – Tela de descrição
 
 ```dart
 class DescricaoScreen extends StatelessWidget {
