@@ -1,6 +1,7 @@
 #Descrição dos Widgets utilizados
 
 A seguir, temos uma descrição de todos os widgets utilizados no projeto de aplicativo mobile, o objetivo é fornecer uma referência clara sobre a função de cada widget, em quais telas são aplicados e como contribuem para a construção da interface e da experiência do usuário.
+
 ---
 
 # MaterialApp
