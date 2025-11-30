@@ -4,7 +4,7 @@
 
 ---
 
-# Serviço 1 – ProdutoService
+# Serviço ProdutoService
 
 ```dart
 class ProdutoService {
@@ -20,7 +20,7 @@ função: Este serviço é responsável por ler o arquivo `produtos.json` locali
 
 ---
 
-# Serviço 2 – MaterialService
+# Serviço MaterialService
 
 ```dart
 class MaterialService {
@@ -37,7 +37,7 @@ função: Este serviço carrega os materiais disponíveis do arquivo `materiais.
 
 ---
 
-# Serviço 3 – MarcasService
+# Serviço MarcasService
 
 ```dart
 class MarcasService {
@@ -53,7 +53,7 @@ função: Este serviço lê o arquivo `marcas.json` e transforma os dados em uma
 
 ---
 
-# Serviço 4 – CategoriasService
+# Serviço CategoriasService
 
 ```dart
 class CategoriasService {
