@@ -186,7 +186,7 @@ Função: Este bloco constrói a lista de materiais. Cada item da lista é exibi
 
 A tela de Materiais:
 
--  Possui app bar personalizada.
+-  Possui barra de navegação superior.
 -  Exibe o título “Materiais” centralizado.
 -  Carrega os dados de materiais e produtos a partir de arquivos JSON.
 -  Mostra cada material em um card clicável.
