@@ -1,4 +1,4 @@
-A seguir, temos a explicação de todo o código e desenvolvimento da tela inicial do aplicativo, divido em blocos de código para otimizar a explicação.
+## A seguir, temos a explicação de todo o código e desenvolvimento da tela inicial do aplicativo, divido em blocos de código para otimizar a explicação.
 ---
 
 # Importações
