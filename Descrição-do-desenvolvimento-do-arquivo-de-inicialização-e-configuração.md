@@ -71,7 +71,7 @@ função: Este bloco define a classe principal do aplicativo, `AutoCollectionsAp
 
 # Resumo Geral do arquivo main.dart
 
-O `main.dart`:
+O main.dart:
 
 -  Define o ponto de entrada do aplicativo com a função `main()`.
 -  Importa todas as telas e pacotes necessários.
