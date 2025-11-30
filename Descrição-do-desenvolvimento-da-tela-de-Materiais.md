@@ -186,11 +186,11 @@ Função: Este bloco constrói a lista de materiais. Cada item da lista é exibi
 
 A tela de Materiais:
 
-* Possui app bar personalizada.
-* Exibe o título “Materiais” centralizado.
-* Carrega os dados de materiais e produtos a partir de arquivos JSON.
-* Mostra cada material em um card clicável.
-* Ao selecionar um material, a tela de descrição mostra apenas os produtos filtrados por ele.
-* O layout é responsivo, ajustando o tamanho dos cards à largura da tela.
-* Foi construída para facilitar a navegação e a visualização dos produtos de acordo com seus materiais.
+-  Possui app bar personalizada.
+-  Exibe o título “Materiais” centralizado.
+-  Carrega os dados de materiais e produtos a partir de arquivos JSON.
+-  Mostra cada material em um card clicável.
+-  Ao selecionar um material, a tela de descrição mostra apenas os produtos filtrados por ele.
+-  O layout é responsivo, ajustando o tamanho dos cards à largura da tela.
+-  Foi construída para facilitar a navegação e a visualização dos produtos de acordo com seus materiais.
 
