@@ -38,12 +38,9 @@ Lista todas as marcas disponíveis na qual a loja trabalha, carregadas do JSON d
 
 ---
 
-<img width="778" height="1600" alt="image" src="https://github.com/user-attachments/assets/7924c9b8-c3bd-4adb-801e-007d249f30e3" />
-
+<img width="781" height="1600" alt="image" src="https://github.com/user-attachments/assets/98be1bc6-031b-4c05-9675-b7b6428856d3" />
 
 # Tela de Descrição das Marcas
- 
-<img width="781" height="1600" alt="image" src="https://github.com/user-attachments/assets/98be1bc6-031b-4c05-9675-b7b6428856d3" />
 
 A tela acima é redirecionada ao clicar em alguma marca da tela de marcas, e mostra informações como nome, logo, descrição e produtos associados a wessa marca, sendo navegável entre telas pela barra de navegação.
 
