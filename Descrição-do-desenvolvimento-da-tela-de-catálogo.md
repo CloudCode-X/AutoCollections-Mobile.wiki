@@ -1,8 +1,6 @@
-Aqui está a divisão do código em blocos *maiores*, com explicações das *subpartes*, seguindo seu pedido:
-– sem negrito
-– apenas itálico quando necessário
-– descrição com *função: …* em texto corrido
-– menos blocos de código, cada um com explicação completa.
+# Desenvolvimento da tela de Catálogo
+
+A seguir, temos a explicação de todo o código e desenvolvimento da tela de Catálogo do aplicativo, divido em blocos de código para otimizar a explicação.
 
 ---
 
