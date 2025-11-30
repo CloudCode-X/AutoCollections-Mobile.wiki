@@ -1,126 +1,132 @@
- #desenvolvimento da tela inicial
+ # Desenvolvimento da tela inicial
 
 A seguir, temos a explicação de todo o código e desenvolvimento da tela inicial do aplicativo, divido em blocos de código para otimizar a explicação.
 
 ---
 
-# Importações
+# Bloco 1 – Importações, classe principal e estrutura inicial
 
-<img width="617" height="123" alt="image" src="https://github.com/user-attachments/assets/4df42619-1cdb-4aa4-a18a-9a4ea50cece2" />
+```dart
+// ignore_for_file: file_names, depend_on_referenced_packages
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
-Função:
+import 'catalogoPag.dart';
 
-A primeira linha desativa avisos do Flutter sobre nomes de arquivos e dependências. E logo abaixo importa os arquivos 'Material Design' para componentes visuais do Flutter, 'Google Fonts' permitindo usar fontes personalizadas, e a página 'CatalogoScreen' que é necessária para navegação. Em resumo, permite usar widgets, textos estilizados e a navegação para a próxima tela.
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+```
 
----
-
-# Declaração da Classe da Tela Inicial
-
-<img width="442" height="77" alt="image" src="https://github.com/user-attachments/assets/b41febc3-2ac3-4d6e-8487-ab730bb8b790" />
-
-Função:
-
-Esse trecho do código cria uma tela inicial como um 'StatelessWidget', já que ela não precisa mudar dinamicamente. No geral, define a primeira tela vista pelo usuário ao abrir o aplicativo.
+função: Este bloco prepara o arquivo para usar os recursos necessários da tela inicial. Ele importa o Material Design do Flutter, permitindo criar a interface gráfica; importa a biblioteca Google Fonts, que possibilita usar fontes personalizadas como Montserrat; e importa a página `CatalogoScreen`, que será acessada quando o usuário tocar no botão de entrada. A classe `HomeScreen` define a tela inicial como um `StatelessWidget`, já que ela não precisa alterar estado durante seu uso. Tudo aqui estabelece a base estrutural da tela que dá boas-vindas ao usuário e faz a ponte com a próxima tela do aplicativo.
 
 ---
 
-# Estrutura Principal da Tela (Scaffold)
+# Bloco 2 – Scaffold, fundo com gradiente e área central com rolagem
 
-<img width="385" height="107" alt="image" src="https://github.com/user-attachments/assets/fcc532b2-166f-4752-8cac-5b7cc68acf46" />
+```dart
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Container(
+        width: double.infinity,
+        height: double.infinity,
+        decoration: const BoxDecoration(
+          gradient: RadialGradient(
+            center: Alignment.center,
+            radius: 1.0,
+            colors: [
+              Color(0xFF9B2B1F),
+              Color(0xFF2D1A10),
+            ],
+            stops: [0.0, 1.0],
+          ),
+        ),
+        child: SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              physics: const BouncingScrollPhysics(),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                    horizontal: 24.0, vertical: 40.0),
+```
 
-Função:
-
-O 'Scaffold' presente no código, fornece a estrutura básica da tela, O 'body' recebe um Container, que será o fundo da tela. Dessa forma, criando a base onde todos os outros componentes serão montados.
-
----
-
-# Fundo com Gradiente Radial
-
-<img width="403" height="261" alt="image" src="https://github.com/user-attachments/assets/dd5db946-4314-4fd2-8565-b2ca50546ab5" />
-
-Função:
-
-Cria um 'gradiente radial' com duas cores específicas da identidade AutoCollections, gerando o fundo visual característico da tela inicial.
-
----
-
-# SafeArea + Center
-
-<img width="182" height="47" alt="image" src="https://github.com/user-attachments/assets/1bcce587-334e-4310-8a69-fffcb2be3e8a" />
-
-Função:
-
-O `SafeArea`: evita que conteúdo fique atrás da barra superior ou inferior do celular, já o `Center` centraliza todos os elementos da tela. Ambos mantém o conteúdo bem posicionado e protegido visualmente.
-
-# Rolagem com SingleChildScrollView
-
-<img width="438" height="52" alt="image" src="https://github.com/user-attachments/assets/b02cac38-9cfc-4880-8e8b-011b099c6b32" />
-
-Função:
-Esse trecho permite a rolagem da tela. O `BouncingScrollPhysics` dá aqueleum efeito de “puxar e voltar”. Evita quebra de layout em telas menores e melhora a experiência visual.
+função: Este bloco monta toda a estrutura visual da tela inicial. O `Scaffold` serve como esqueleto básico da tela. Dentro dele, o Container cria o fundo usando um gradiente radial que mistura tons característicos da identidade da ``AutoCollections. O `SafeArea` garante que todo o conteúdo fique protegido de barras do sistema. O Center centraliza todo o layout verticalmente. O `SingleChildScrollView` permite que a tela deslize caso o dispositivo seja menor, e suas físicas de rolagem dão um efeito suave. O `Padding` aplica espaçamento ao redor de todo o conteúdo, mantendo o layout proporcional e agradável. Este bloco prepara a tela para exibir os elementos centrais: logo, textos e botão, estruturando o ambiente visual e garantindo adaptação a diferentes tamanhos de tela.
 
 ---
 
-# Padding Geral + Coluna Principal
+# Bloco 3 – Logo, textos e o botão de navegação
 
-<img width="642" height="147" alt="image" src="https://github.com/user-attachments/assets/ce1e19a5-76fe-4a75-a946-b1f2aa0d78c9" />
+```dart
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  children: [
+                    SizedBox(
+                      width: 280,
+                      height: 280,
+                      child: Image.asset(
+                        'assets/img/logoCliente.png',
+                        fit: BoxFit.contain,
+                      ),
+                    ),
+                    const SizedBox(height: 25),
+                    Text(
+                      'AutoCollections',
+                      textAlign: TextAlign.center,
+                      style: GoogleFonts.montserrat(
+                        color: const Color(0xFFE1BC7B),
+                        fontSize: 34,
+                        fontWeight: FontWeight.w700,
+                        letterSpacing: 0.8,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      'WHERE PASSION MEETS PRECISION',
+                      textAlign: TextAlign.center,
+                      style: GoogleFonts.montserrat(
+                        color: const Color(0xFFE1BC7B),
+                        fontSize: 15,
+                        fontWeight: FontWeight.w400,
+                        letterSpacing: 1.1,
+                      ),
+                    ),
+                    const SizedBox(height: 70),
+                    SizedBox(
+                      width: 220,
+                      height: 50,
+                      child: ElevatedButton(
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: const Color(0xFFE1BC7B),
+                          foregroundColor: const Color(0xFF513020),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          elevation: 4,
+                        ),
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) => const CatalogoScreen(),
+                            ),
+                          );
+                        },
+                        child: const Text(
+                          'Entrar',
+                          style: TextStyle(
+                            fontSize: 20,
+                            fontWeight: FontWeight.w600,
+                            color: Color(0xFF513020),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ), 
+```
 
-Função:
-
-Adiciona espaçamento ao redor do conteúdo, coloca todos os widgets principais verticalmente. De modo geral, organiza todos os elementos da interface de forma limpa e centralizada.
-
----
-
-# Logomarca da AutoCollections
-
-<img width="337" height="200" alt="image" src="https://github.com/user-attachments/assets/ad9b8159-b1fc-4625-ad73-77650438b11f" />
-
-Função:
-
-Exibe a logomarca com tamanho fixo e apresenta a identidade visual da marca assim que o aplicativo é aberto.
-
----
-
-# Texto do Título:
-
-<img width="372" height="237" alt="image" src="https://github.com/user-attachments/assets/a4bf1c78-ffc7-4670-9229-e88a27efe2b0" />
-
-Função:
-
-Exibe o nome da empresa com fonte personalizada e reforça a identidade visual, dando destaque ao nome da marca.
-
----
-
-# Texto do Slogan
-
-<img width="448" height="237" alt="image" src="https://github.com/user-attachments/assets/f6ae6a96-4c6a-4def-ba2d-930a2be28cde" />
-
-Função: 
-
-Mostra o slogan com estilo diferenciado e mais leve. Além de complementar a parte visual da tela com uma frase marcante da marca.
-
----
-
-# Botão de iniciar
-
-<img width="492" height="707" alt="image" src="https://github.com/user-attachments/assets/6fcd3290-b28c-4b8e-9656-69904c860d9f" />
-
-Função:
-
-Cria o botão principal da tela, define design (cores, bordas, tamanho), e ao ser clicado, leva o usuário para a tela de catálogo. Sendo o elemento que permite o usuário começar a explorar o conteúdo do aplicativo.
-
----
-
-# Organização com SizedBox
-
-Ao longo do código, vários `SizedBox` foram usados:
-
-<img width="276" height="23" alt="image" src="https://github.com/user-attachments/assets/04939b29-1628-42ca-909c-a1b8dbe8ae5f" />
-<img width="277" height="20" alt="image" src="https://github.com/user-attachments/assets/820b1543-64e4-4406-9712-dff330d71fbb" />
-
-Função:
-
-Eles criam espaçamentos verticais entre os elementos, melhorando o layout, tornando a visualização mais limpa, leve e organizada.
+função: Este bloco exibe todo o conteúdo principal da tela. A `Column` organiza os elementos verticalmente. A imagem da logomarca é carregada dos assets do app e exibida em um tamanho fixo para manter proporcionalidade. Os dois textos seguintes formam o nome da marca e o slogan, ambos estilizados com a fonte Montserrat da Google Fonts. Os `SizedBox` garantem espaçamentos bem distribuídos. O botão de entrada é construído com `ElevatedButton` e recebe uma estilização personalizada com cores e bordas arredondadas; ao ser pressionado, envia o usuário para a tela do catálogo usando navegação por `MaterialPageRoute`. Esse bloco é responsável por apresentar visualmente a identidade da marca e fornecer a ação principal da tela inicial: acessar o catálogo de produtos.
 
 ---
 
