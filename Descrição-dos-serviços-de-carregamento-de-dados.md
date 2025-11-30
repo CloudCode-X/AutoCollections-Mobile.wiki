@@ -1,6 +1,7 @@
 # Descrição do desenvolvimento dos Serviços de carregamento de dados
 
-O aplicativo AutoCollections utiliza serviços para carregar os dados de produtos, materiais, marcas e categorias diretamente de arquivos JSON localizados na pasta `assets/data/`. Cada serviço é responsável por ler o arquivo correspondente, interpretar o conteúdo JSON e retornar uma lista de objetos do tipo apropriado para ser usada nas telas do aplicativo. Sendo eles o `ProdutoService`, que carrega os produtos do arquivo `produtos.json`, o `MaterialService `que carrega os materiais do arquivo `materiais.json`, o `MarcasService` que carrega as marcas do arquivo `marcas.json`, e o `CategoriasService` que carrega as categorias do arquivo `categorias.json`. A seguir, temos a explicação do código e função de cada serviço.
+ O aplicativo AutoCollections utiliza serviços para carregar os dados de produtos, materiais, marcas e categorias diretamente de arquivos JSON localizados na pasta `assets/data/`. Cada serviço é responsável por ler o arquivo correspondente, interpretar o conteúdo JSON e retornar uma lista de objetos do tipo apropriado para ser usada nas telas do aplicativo. Sendo eles o `ProdutoService`, que carrega os produtos do arquivo `produtos.json`, o `MaterialService `que carrega os materiais do arquivo `materiais.json`, o `MarcasService` que carrega as marcas do arquivo `marcas.json`, e o `CategoriasService` que carrega as categorias do arquivo `categorias.json`. A seguir, temos a explicação do código e função de cada serviço.
+
 ---
 
 # Serviço 1 – ProdutoService
@@ -67,7 +68,9 @@ class CategoriasService {
 
 função: Este serviço lê o arquivo `categorias.json` e converte cada item em um objeto `Categoria`. A função `carregarCategorias()` retorna uma lista de categorias que pode ser usada para exibição na tela de categorias.
 
-# Resumo geral dos Serviços:
+# Resumo geral dos Serviços
+
+Serviços:
 
 - ProdutoService: carrega os produtos do arquivo produtos.json e os converte em objetos Produto.
 
