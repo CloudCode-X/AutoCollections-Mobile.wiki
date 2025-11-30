@@ -109,6 +109,8 @@ Função:
 
 Cria o botão principal da tela, define design (cores, bordas, tamanho), e ao ser clicado, leva o usuário para a tela de catálogo. Sendo o elemento que permite o usuário começar a explorar o conteúdo do aplicativo.
 
+---
+
 # Organização com SizedBox
 
 Ao longo do código, vários `SizedBox` foram usados:
