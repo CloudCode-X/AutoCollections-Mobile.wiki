@@ -1,10 +1,10 @@
-#Desenvolvimento da barra de navegação superior
+# Desenvolvimento da barra de navegação superior
 
 A seguir temos a barra de navegação superior (`AppBar`) dividida em blocos de código, com o objetivo de facilitar a compreensão de cada trecho de código;
 
 ---
 
-Bloco 1 – Importações e declaração da classe
+# Bloco 1 – Importações e declaração da classe
 
 ```dart
 import 'package:flutter/material.dart';
@@ -14,7 +14,7 @@ função: Este bloco importa o pacote Flutter Material, essencial para criar wid
 
 ---
 
-Bloco 2 – Propriedades e tamanho da barra
+# Bloco 2 – Propriedades e tamanho da barra
 
 ```dart
 final bool noSelection;
@@ -32,7 +32,7 @@ função: Define a propriedade `noSelection`, que controla se algum botão de na
 
 ---
 
-Bloco 3 – Função de navegação
+# Bloco 3 – Função de navegação
 
 ```dart
 void _pushNamedReplace(BuildContext context, String route) {
@@ -45,7 +45,7 @@ função: Cria uma função privada que realiza a navegação entre telas do apl
 
 ---
 
-Bloco 4 – Construção visual e largura da tela
+# Bloco 4 – Construção visual e largura da tela
 
 ```dart
 final current = ModalRoute.of(context)?.settings.name ?? '';
@@ -56,7 +56,7 @@ função: Obtém o nome da rota atual para identificar qual botão deve aparecer
 
 ---
 
-Bloco 5 – Ajustes de responsividade
+# Bloco 5 – Ajustes de responsividade
 
 ```dart
 double fontSize;
@@ -75,7 +75,7 @@ função: Calcula o tamanho da fonte dos botões de navegação com base na larg
 
 ---
 
-Bloco 6 – Estilo dos botões
+# Bloco 6 – Estilo dos botões
 
 ```dart
 TextStyle navStyle(bool selected) => TextStyle(
@@ -89,7 +89,7 @@ função: Define o estilo dos botões. Botões selecionados recebem cor e peso d
 
 ---
 
-Bloco 7 – Layout da barra e logo
+# Bloco 7 – Layout da barra e logo
 
 ```dart
 return AppBar(
@@ -135,7 +135,7 @@ função: Monta visualmente a barra. Inclui o fundo vermelho escuro, o logo do c
 
 ---
 
-Bloco 8 – Botões de navegação
+# Bloco 8 – Botões de navegação
 
 ```dart
 Widget _navButton(
@@ -167,7 +167,7 @@ função: Define os botões individuais usados na barra de navegação. Cada bot
 
 ---
 
-Resumo geral da barra de navegação:
+# Resumo geral da barra de navegação:
 
 -  Altura fixa de 90 pixels.
 -  Fundo vermelho escuro com logo do cliente à esquerda.
