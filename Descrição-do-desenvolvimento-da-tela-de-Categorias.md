@@ -169,7 +169,7 @@ função: Aqui a tela monta a estrutura visual principal usando um `Scaffold` co
 }
 ```
 
-função: Este bloco monta o layout principal da tela. Um `ListView.builder` cria dinamicamente a lista de categorias carregadas do JSON, com o título "Categorias" no topo. Cada card é clicável e redireciona para a `DescricaoScreen`, mostrando produtos filtrados pela categoria. `LayoutBuilder` e `ConstrainedBox` garantem que os cards sejam responsivos, mantendo tamanhos máximos e mínimos para diferentes telas. Cada card exibe o nome da categoria com fonte personalizada e cor consistente com o tema do app.
+função: Este bloco monta o layout principal da tela. Um `ListView.builder` cria dinamicamente a lista de categorias carregadas do JSON, com o título "Categorias" no topo. Cada card é clicável e redireciona para a `DescricaoScreen`, mostrando produtos filtrados pela categoria. `LayoutBuilder` e `ConstrainedBox` garantem que os cards sejam responsivos, mantendo tamanhos máximos e mínimos para diferentes telas. Cada card exibe o nome da categoria em exposição. 
 
 ---
 
