@@ -239,9 +239,9 @@ função: Este bloco monta a tela de descrição de material ou categoria. O tí
 
 # Resumo Geral da Tela
 
-* Mostra o título e a descrição de um material ou categoria.
-* Exibe uma imagem opcional do material/categoria.
-* Lista os produtos associados em cards interativos com efeito de hover.
-* Cada card leva à página de descrição detalhada do produto (`ProdutoDescPag`).
-* Layout responsivo, organizado e com espaçamento consistente.
-* Os produtos exibidos vêm de um JSON, integrando a interface com a fonte de dados.
+-  Mostra o título e a descrição de um material ou categoria.
+-  Exibe uma imagem opcional do material/categoria.
+-  Lista os produtos associados em cards interativos com efeito de hover.
+-  Cada card leva à página de descrição detalhada do produto (`ProdutoDescPag`).
+-  Layout responsivo, organizado e com espaçamento consistente.
+-  Os produtos e dados exibidos vêm de um JSON, integrando a interface com a fonte de dados.
